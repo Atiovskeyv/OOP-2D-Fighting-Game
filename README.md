@@ -21,7 +21,6 @@ A local two-player **2.5D Fighting Game** built in **Unity 6 (`6000.4.3f1`, URP)
 
 ```mermaid
 classDiagram
-    direction LR
 
     class IKeyboardBinding {
         <<interface>>
